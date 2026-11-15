@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "tier": "bot",
+  "goodiesUnlocked": false,
+  "protected": ["goodies/"],
+  "note": "Ships with the above-average bot. Goodies stay locked until a key from .cursor/key-pack.json is redeemed: node scripts/unlock-template.mjs --key YOUR_KEY"
+}

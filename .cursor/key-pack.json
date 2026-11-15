@@ -1,0 +1,32 @@
+{
+  "name": "Bobbi starter key pack",
+  "version": 1,
+  "description": "Made-up keys for now. Each unused key unlocks the goodies. Replace this pack with real sale keys later.",
+  "keys": [
+    {
+      "code": "BOBBI-GOODIE-A7K9",
+      "label": "Starter pack key 1",
+      "used": false
+    },
+    {
+      "code": "BOBBI-GOODIE-M2QX",
+      "label": "Starter pack key 2",
+      "used": false
+    },
+    {
+      "code": "BOBBI-GOODIE-R4WP",
+      "label": "Starter pack key 3",
+      "used": false
+    },
+    {
+      "code": "BOBBI-GOODIE-H8TN",
+      "label": "Starter pack key 4",
+      "used": false
+    },
+    {
+      "code": "BOBBI-GOODIE-Z1LC",
+      "label": "Starter pack key 5",
+      "used": false
+    }
+  ]
+}
